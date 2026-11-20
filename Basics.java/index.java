@@ -4,7 +4,7 @@ class index {
     public static void main(String[] args) {
         System.out.println("jay Rajputana");
         System.out.println( "ayush" );
-        System.out.println(4+3);
+        System.out.println(4+7);
         //this is my first code
     }
 }
