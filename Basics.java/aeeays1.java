@@ -80,7 +80,44 @@ public class aeeays {
 
         // find the maximum value inside the array
 
+        // int arr[] = {2,3,5,7,9};
+        // int maxvalue = arr[0];
+        // int n = arr.length;
         
+        // // maxvalue lo array ke sabhi element ke sath campare kro 
+        // for(int i=0; i<=n-1; i++){
+        //     if(arr[i]>maxvalue){
+        //         //update maxvalue
+        //         maxvalue = arr[i];
+        //     }
+        // }
+        // System.out.println(maxvalue);
+
+
+
+
+        // find the minimum value of array
+
+        int arr[] = {2,3,5,63,53,55,34};
+        int minimumValue = arr[0];
+        int n = arr.length;
+
+        // minimum value ko sabhi value se cheack karenge
+        for(int i=0;i<=n-1;i++){
+            if(arr[i]<minimumValue ){
+                //update minimumValue
+                minimumValue = arr[i];
+            }
+        }
+        System.out.println(minimumValue);
+
+
+
+
+
+        
+
+
 
 
 
