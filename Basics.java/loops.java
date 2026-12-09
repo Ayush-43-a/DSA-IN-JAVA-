@@ -92,7 +92,8 @@ public class loops {
          }
 
         // Do while loop 
-         // ye ek baar to chalega hi condition true ho ya ma ho 
+         // ye ek baar to chalega hi condition true ho ya ma ho neche dekh lo code mai kyoki code exicute hone
+         // ke baad  condition  cheak hui hai  
 
          int p=1;
          do{

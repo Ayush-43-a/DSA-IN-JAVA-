@@ -38,6 +38,7 @@ public class datatype {
 
      char firstCharacter = 'A';
      System.out.println("my First Character is " + (char)(firstCharacter + 2));
+     
 
       
 
