@@ -15,31 +15,31 @@ public class patternprinting {
 
 
 
-       // solid rectengular
+    //    solid rectengular
 
-    //    int n=6;
-    //    for(int row=1;row<=n;row++){
-    //     //colomns ke liye 
-    //     for(int col=1;col<=5;col++){
-    //         System.out.print("* ");
-    //     }
-    //     System.out.println();
-    //    }
+       int n=6;
+       for(int row=1;row<=n;row++){
+        //colomns ke liye 
+        for(int col=1;col<=5;col++){
+            System.out.print("* ");
+        }
+        System.out.println();
+       }
 
 
     
 
         // print right angle triangl
 
-        int n=5;
-        for(int row=1; row<=n;row++){
-            //for each row -> variable column
-            // formula -> col -> value of row
-            for(int col=1;col<=row;col++){
-                System.out.print("* ");
-            }
-            System.out.println();
-        }
+        // int n=5;
+        // for(int row=1; row<=n;row++){
+        //     //for each row -> variable column
+        //     // formula -> col -> value of row
+        //     for(int col=1;col<=row;col++){
+        //         System.out.print("* ");
+        //     }
+        //     System.out.println();
+        // }
 
    
  }
