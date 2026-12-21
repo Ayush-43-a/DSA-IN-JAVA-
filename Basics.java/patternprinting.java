@@ -2,7 +2,7 @@ public class patternprinting {
     static void main(){
      
        // pattern printing
-    // int n=4;
+    //  int n=4;
     //  for(int row=1;row<=4;row++){
     //     // for each row -n columns 
     //     for(int col=1;col<=n;col++){
@@ -17,14 +17,14 @@ public class patternprinting {
 
     //    solid rectengular
 
-       int n=6;
-       for(int row=1;row<=n;row++){
-        //colomns ke liye 
-        for(int col=1;col<=5;col++){
-            System.out.print("* ");
-        }
-        System.out.println();
-       }
+    //    int n=6;
+    //    for(int row=1;row<=n;row++){
+    //     //colomns ke liye 
+    //     for(int col=1;col<=5;col++){
+    //         System.out.print("* ");
+    //     }
+    //     System.out.println();
+    //    }
 
 
     
