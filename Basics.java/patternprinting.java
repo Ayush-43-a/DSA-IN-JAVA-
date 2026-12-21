@@ -41,6 +41,20 @@ public class patternprinting {
         //     System.out.println();
         // }
 
+
+
+
+        //
+
+
+
+
+
+
+
+
+
+
    
  }
 }

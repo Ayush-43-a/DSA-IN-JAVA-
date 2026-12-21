@@ -1,9 +1,8 @@
- int n=4;
-     for(int row=1;row<=4;row++){
-        // for each row -n columns 
-        for(int col=1;col<=n;col++){
-            System.out.print("* ");
-        }
-        // move to next line 
-        System.out.println();
-      }
+ int n=6;
+    //    for(int row=1;row<=n;row++){
+    //     //colomns ke liye 
+    //     for(int col=1;col<=5;col++){
+    //         System.out.print("* ");
+    //     }
+    //     System.out.println();
+    //    }
