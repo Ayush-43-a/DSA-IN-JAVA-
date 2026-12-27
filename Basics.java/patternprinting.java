@@ -2,15 +2,15 @@ public class patternprinting {
     static void main(){
      
        // pattern printing
-    //  int n=4;
-    //  for(int row=1;row<=4;row++){
-    //     // for each row -n columns 
-    //     for(int col=1;col<=n;col++){
-    //         System.out.print("* ");
-    //     }
-    //     // move to next line 
-    //     System.out.println();
-    //   }
+     int n=4;
+     for(int row=1;row<=4;row++){
+        // for each row -n columns 
+        for(int col=1;col<=n;col++){
+            System.out.print("* ");
+        }
+        // move to next line 
+        System.out.println();
+      }
 
 
 
@@ -31,15 +31,15 @@ public class patternprinting {
 
         // print right angle triangl
 
-        int n=5;
-        for(int row=1; row<=n;row++){
-            //for each row -> variable column
-            // formula -> col -> value of row
-            for(int col=1;col<=row;col++){
-                System.out.print("* ");
-            }
-            System.out.println();
-        }
+        // int n=5;
+        // for(int row=1; row<=n;row++){
+        //     //for each row -> variable column
+        //     // formula -> col -> value of row
+        //     for(int col=1;col<=row;col++){
+        //         System.out.print("* ");
+        //     }
+        //     System.out.println();
+        // }
 
 
 
