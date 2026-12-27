@@ -114,7 +114,12 @@ public class patternprinting {
 
 
 
-        /
+
+        
+
+
+
+        
 
 
 
