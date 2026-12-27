@@ -44,7 +44,22 @@ public class patternprinting {
 
 
 
-        //
+         int n=5;
+         for ( int row=1;row<=n;row++){
+            //for each row star and space 
+            for(int col=1;col<=n-row;col++){
+                // space
+                System.out.print(" ");
+            }
+            //star
+            for( int col=1;col<=n;col++){
+            System.out.print("* ");
+         }
+         //move to next line 
+         System.out.println();
+        }
+
+        
 
 
 
