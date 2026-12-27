@@ -44,22 +44,79 @@ public class patternprinting {
 
 
 
-         int n=5;
-         for ( int row=1;row<=n;row++){
-            //for each row star and space 
-            for(int col=1;col<=n-row;col++){
-                // space
-                System.out.print(" ");
-            }
-            //star
-            for( int col=1;col<=n;col++){
-            System.out.print("* ");
-         }
-         //move to next line 
-         System.out.println();
-        }
+        //  int n=5;
+        //  for ( int row=1;row<=n;row++){
+        //     //for each row star and space 
+        //     for(int col=1;col<=n-row;col++){
+        //         // space
+        //         System.out.print(" ");
+        //     }
+        //     //star
+        //     for( int col=1;col<=n;col++){
+        //     System.out.print("* ");
+        //  }
+        //  //move to next line 
+        //  System.out.println();
+        // }
 
-        
+
+
+        // invered rightangle
+
+        // int n=5;
+        // for(int row=1;row<=n;row++){
+        //     for(int col=1;col<=n-row+1;col++){
+        //         System.out.print("* ");
+        //     }
+        //     //move to next row
+        //     System.out.println();
+        // }
+
+
+
+        // solid peramid petturn
+
+        // int n =5;
+        // for(int row=1;row<=n;row++){
+        //     //for each row veiable columns
+        //     // space
+        //     for(int col=1;col<=n-row;col++){
+        //         System.out.print(" ");
+
+        //     }
+        //     //star
+        //     for(int col=1;col<=2*row-1;col++){
+        //         System.out.print("*");
+
+        //     }
+        //     //move to next kine 
+        //     System.out.println();
+
+        // }
+
+
+
+    
+        //inverted solid peramid
+
+        // int n=4;
+        // for(int row=1;row<=n;row++){
+        //     for(int col=1;col<=row-1;col++){
+        //         System.out.print(" ");
+
+        //     }
+        //     for(int col=1;col<=2*n-row-(row-1);col++){
+        //     System.out.print("*");
+        //     }
+        //     System.out.println();
+
+        // }
+
+
+
+        /
+
+
 
 
 
