@@ -1,8 +1,9 @@
  int n=5;
-        for(int row=1;row<=n;row++){
-            for(int col=1;col<=n-row+1;col++){
+        for(int row=1; row<=n;row++){
+            //for each row -> variable column
+            // formula -> col -> value of row
+            for(int col=1;col<=row;col++){
                 System.out.print("* ");
             }
-            //move to next row
             System.out.println();
         }
