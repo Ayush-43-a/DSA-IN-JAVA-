@@ -1,7 +1,7 @@
 public class patternprinting {
     static void main(){
      
-       // pattern printing
+    // pattern printing
     //  int n=4;
     //  for(int row=1;row<=4;row++){
     //     // for each row -n columns 
