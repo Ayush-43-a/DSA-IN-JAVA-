@@ -165,25 +165,29 @@ public class patternprinting {
 
 
 
-     int n=5;
+     int n=10;
      for(int row=1;row<=n;row++){
-        if(row==1||row==2||row==5){
-            for (int col=1;col<=row;col++){
-                System.out.print("* ");
+        //for each row ->variable columns
+        if(row==1 || row==2 || row==n){
+            for(int col=1; col<=row;col++){
+                System.out.print("*");
             }
+
         }
         else{
-            //middle rows
-            System.out.print("* ");
+            // middle rows
+            // 1*
+            System.out.print("*");
+            // (row-2) space
             for(int col=1;col<=(row-2);col++){
                 System.out.print(" ");
+
             }
-            System.out.print(" ");
-
+            //1*
+            System.out.print("*");
         }
+        //move to next line
         System.out.println();
-
-          
      }
 
 
